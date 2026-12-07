@@ -8,14 +8,6 @@ export const OurClientsContainer = () => {
       </label>
       <div className="flex flex-col md:flex-row gap-4">
         <OurClientsCard
-          imageUrl="/logojup.png"
-          imageAlt="Logo JottaUp"
-          redirectUrl="https://jottaup.com.br/"
-        >
-          JottaUp <br />
-          Digital Marketing
-        </OurClientsCard>
-        <OurClientsCard
           imageUrl="/ar3.png"
           imageAlt="Logo AR3 Advocacia"
           redirectUrl="https://www.instagram.com/ar3.advocacia/"
